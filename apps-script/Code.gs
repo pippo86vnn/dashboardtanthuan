@@ -164,7 +164,7 @@ function setupSheets() {
   var chSheet = getOrCreateSheet_(ss, SHEETS.CAU_HINH, ['key', 'value']);
   if (chSheet.getLastRow() <= 1) {
     var chRows = [
-      ['han_chot', '2026-12-13'],
+      ['han_chot', '2027-01-13'],
       ['nguong_do', '50'],
       ['nguong_vang', '80'],
       ['ten_don_vi', 'Phòng Văn hóa - Xã hội, UBND Phường Tân Thuận'],
@@ -363,7 +363,7 @@ function buildDashboardPayload_() {
   return {
     updatedAt: configMap.cap_nhat_cuoi || formatIsoNow_(),
     config: {
-      deadline: configMap.han_chot || '2026-12-13',
+      deadline: configMap.han_chot || '2027-01-13',
       redBelow: toNumberOrDefault_(configMap.nguong_do, 50),
       yellowBelow: toNumberOrDefault_(configMap.nguong_vang, 80),
       unitName: configMap.ten_don_vi || 'Phòng Văn hóa - Xã hội, UBND Phường Tân Thuận',

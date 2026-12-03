@@ -179,7 +179,7 @@ export function generateDemoPayload(): DashboardPayload {
   return {
     updatedAt: `${today}T10:15:00+07:00`,
     config: {
-      deadline: '2026-12-13',
+      deadline: '2027-01-13',
       redBelow: 50,
       yellowBelow: 80,
       unitName: 'Phòng Văn hóa - Xã hội, UBND Phường Tân Thuận',

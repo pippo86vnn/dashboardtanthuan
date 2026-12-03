@@ -50,7 +50,7 @@
    - `DanhMucKP`: 51 khu phố từ `khu_pho_seed.csv` (chỉ có họ tên ĐTV và người nhập liệu; 40/51 KP để trống người nhập liệu đúng thực tế).
    - `ChiTieu`: 51 dòng `PCGD` (đã nạp chỉ tiêu các KP có số liệu, để trống ô chưa có chỉ tiêu) và 51 dòng `TNBQ` (để trống chờ admin nhập).
    - `LichSu`: Lưu lịch sử số liệu cộng dồn theo ngày (`ngay`, `kp_id`, `noi_dung`, thu/nhập thường trú & tạm trú).
-   - `CauHinh`: `han_chot=2026-12-13`, `nguong_do=50`, `nguong_vang=80`, `ten_don_vi`, `cap_nhat_cuoi`.
+   - `CauHinh`: `han_chot=2027-01-13`, `nguong_do=50`, `nguong_vang=80`, `ten_don_vi`, `cap_nhat_cuoi`.
    - `NhatKy`: Nhật ký thao tác quản trị (ghi chú rõ khi admin bấm **"Vẫn lưu"** vượt chỉ tiêu).
 
 > **Lưu ý:** Hàm `setupSheets()` an toàn khi chạy lại (chỉ nạp dữ liệu cho sheet đang trống, không ghi đè dữ liệu bạn đã cập nhật).
