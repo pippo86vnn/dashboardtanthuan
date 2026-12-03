@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   AlertTriangle,
   Check,
@@ -12,6 +13,7 @@ import {
   Save,
   Search,
   ShieldCheck,
+  Sparkles,
   Target,
   Users,
 } from 'lucide-react';
@@ -1298,14 +1300,24 @@ export const AdminPage: React.FC = () => {
           </div>
         </div>
 
-        <button
-          type="button"
-          onClick={handleLogout}
-          className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs sm:text-sm font-bold text-slate-700 hover:bg-red-50 hover:border-red-200 hover:text-red-700 transition cursor-pointer"
-        >
-          <LogOut className="h-4 w-4" />
-          Đăng xuất
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <Link
+            to={`/admin/nhap-lieu-ai${isDemo ? '?demo=1' : ''}`}
+            className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl bg-amber-50 border border-amber-300 px-3.5 py-2 text-xs sm:text-sm font-bold text-amber-950 hover:bg-amber-100 transition"
+          >
+            <Sparkles className="h-4 w-4 text-amber-600" />
+            Nhập liệu phiếu bằng AI (Test)
+          </Link>
+
+          <button
+            type="button"
+            onClick={handleLogout}
+            className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs sm:text-sm font-bold text-slate-700 hover:bg-red-50 hover:border-red-200 hover:text-red-700 transition cursor-pointer"
+          >
+            <LogOut className="h-4 w-4" />
+            Đăng xuất
+          </button>
+        </div>
       </div>
 
       {/* 3 Tab quản trị */}

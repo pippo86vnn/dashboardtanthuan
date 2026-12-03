@@ -19,6 +19,7 @@ export default defineConfig({
           react: ['react', 'react-dom', 'react-router-dom'],
           recharts: ['recharts'],
           icons: ['lucide-react'],
+          xlsx: ['xlsx'],
         },
       },
     },

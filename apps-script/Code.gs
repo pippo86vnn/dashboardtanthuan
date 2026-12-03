@@ -257,6 +257,11 @@ function doPost(e) {
       return jsonResponse_({ ok: true, message: 'Xác thực mã PIN thành công.' });
     }
 
+    // Các API của module Nhập liệu AI (#/admin/nhap-lieu-ai) — tự quản lý LockService theo từng thao tác
+    if (action.indexOf('ai') === 0 && typeof handleAiPostAction_ === 'function') {
+      return jsonResponse_(handleAiPostAction_(action, body));
+    }
+
     // Khóa đồng bộ khi ghi vào Sheet để tránh ghi đè đồng thời
     var lock = LockService.getScriptLock();
     lock.waitLock(15000);
