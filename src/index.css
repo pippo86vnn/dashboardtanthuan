@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --navy-950: #071d40;
+    --navy-900: #0b2a5b;
+    --navy-800: #003a7a;
+    --navy-700: #0f4c94;
+    --accent-red: #c8102e;
+    --page-bg: #f4f7fb;
+  }
+
+  html {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--page-bg);
+    color: #0f172a;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--page-bg);
+    overflow-x: clip;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Ẩn thanh cuộn nhưng vẫn cho phép cuộn ngang menu trên mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Nền xanh navy đặc trưng kèm họa tiết nhẹ */
+.gov-header-bg {
+  background: linear-gradient(135deg, #071e44 0%, #0b2a5b 52%, #003a7a 100%);
+}
